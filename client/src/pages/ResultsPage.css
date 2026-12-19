@@ -1,0 +1,109 @@
+.cw-rec-section-title {
+  margin: 0 0 0.45rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--navy-800);
+}
+
+.cw-rec-list {
+  margin: 0;
+  padding-inline-start: 1.2rem;
+  display: grid;
+  gap: 0.35rem;
+  color: var(--text-primary);
+  font-size: 0.94rem;
+}
+
+.cw-rejected-list {
+  display: grid;
+  gap: var(--space-sm);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cw-rejected-item {
+  padding: 0.75rem 0.9rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--gray-50);
+}
+
+.cw-rejected-item__model {
+  display: block;
+  font-weight: 700;
+  color: var(--navy-900);
+  margin-block-end: 0.2rem;
+}
+
+.cw-rejected-item__reason {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.cw-rule-step {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--gray-50);
+}
+
+.cw-rule-step__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.cw-save-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-sm);
+}
+
+.cw-save-form__field {
+  flex: 1 1 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.cw-save-form__input {
+  font: inherit;
+  font-size: max(1rem, 1em);
+  min-block-size: 2.65rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--white);
+  color: var(--text-primary);
+  box-sizing: border-box;
+  inline-size: 100%;
+}
+
+.cw-share-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  background: var(--gray-50);
+  border: 1px solid var(--border-subtle);
+}
+
+.cw-share-url {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--navy-900);
+  word-break: break-all;
+}

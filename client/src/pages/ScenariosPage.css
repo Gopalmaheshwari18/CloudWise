@@ -1,0 +1,108 @@
+.cw-compare-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding: 0.9rem 1.15rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--blue-100);
+  background: var(--blue-50);
+}
+
+.cw-scenario-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: var(--space-lg);
+}
+
+.cw-scenario-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.cw-scenario-card__meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-sm);
+  padding: 0.75rem;
+  border-radius: var(--radius-sm);
+  background: var(--gray-50);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.875rem;
+}
+
+.cw-scenario-card__label {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.cw-scenario-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  margin-block-start: auto;
+  padding-block-start: var(--space-sm);
+  border-block-start: 1px solid var(--border-subtle);
+}
+
+.cw-check-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-block-size: 2.25rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--navy-900);
+  cursor: pointer;
+}
+
+.cw-check-label input[type='checkbox'] {
+  inline-size: 1.1rem;
+  block-size: 1.1rem;
+  accent-color: var(--blue-500);
+  cursor: pointer;
+}
+
+/* Native confirmation dialog */
+.cw-dialog {
+  max-inline-size: min(92dvw, 440px);
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  background: var(--white);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-md);
+}
+
+.cw-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+.cw-dialog::backdrop {
+  background: rgba(7, 17, 33, 0.55);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.cw-dialog__title {
+  margin: 0 0 0.5rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--navy-900);
+}
+
+.cw-dialog__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-sm);
+  margin-block-start: var(--space-lg);
+}

@@ -1,0 +1,204 @@
+.cw-header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 40;
+  background: var(--navy-900);
+  color: var(--text-on-dark);
+  border-block-end: 1px solid var(--navy-700);
+  box-shadow: var(--shadow-sm);
+}
+
+.cw-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-lg);
+  min-block-size: 4.25rem;
+  padding-block: 0.55rem;
+}
+
+.cw-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+  flex-shrink: 0;
+}
+
+.cw-brand__mark {
+  display: grid;
+  place-items: center;
+  inline-size: 2rem;
+  block-size: 2rem;
+  border-radius: var(--radius-sm);
+  background: var(--blue-500);
+  color: var(--white);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.cw-header__controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  flex-shrink: 0;
+}
+
+/* Backend Status Pill */
+.cw-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-block-size: 2rem;
+  padding: 0.25rem 0.7rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--navy-700);
+  background: var(--navy-800);
+  color: var(--text-on-dark);
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.cw-status-pill:hover {
+  border-color: var(--blue-400);
+}
+
+.cw-status-pill__dot {
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border-radius: 50%;
+  background: var(--gray-300);
+  flex-shrink: 0;
+}
+
+.cw-status-pill--connected .cw-status-pill__dot {
+  background: var(--success-dot);
+}
+
+.cw-status-pill--error .cw-status-pill__dot {
+  background: var(--danger-dot);
+}
+
+/* Mobile Menu Button */
+.cw-menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-block-size: 2.4rem;
+  min-inline-size: 2.4rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--navy-700);
+  background: var(--navy-800);
+  color: var(--white);
+  font-family: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cw-menu-toggle:hover {
+  background: var(--navy-700);
+}
+
+/* Navigation List */
+.cw-nav {
+  display: flex;
+  align-items: center;
+  flex: 1 1 auto;
+  justify-content: center;
+}
+
+.cw-nav__list {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.cw-nav__link {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.25rem;
+  padding: 0.4rem 0.65rem;
+  border-radius: var(--radius-sm);
+  color: var(--text-on-dark-muted);
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+  border-block-end: 2px solid transparent;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.cw-nav__link:hover {
+  color: var(--white);
+  background: var(--navy-800);
+}
+
+.cw-nav__link[aria-current='page'] {
+  color: var(--white);
+  background: var(--navy-800);
+  border-block-end-color: var(--blue-400);
+  font-weight: 700;
+}
+
+/* Hide extra status detail slightly before collapsing nav to keep desktop roomy */
+@media (max-width: 1320px) {
+  .cw-status-pill__detail {
+    display: none;
+  }
+}
+
+/* Responsive Collapse */
+@media (max-width: 1180px) {
+  .cw-header__inner {
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+  }
+
+  .cw-menu-toggle {
+    display: inline-flex;
+  }
+
+  .cw-nav {
+    display: none;
+    order: 3;
+    flex: 0 0 100%;
+    inline-size: 100%;
+    padding-block: var(--space-sm) var(--space-md);
+    border-block-start: 1px solid var(--navy-700);
+  }
+
+  .cw-nav--open {
+    display: block;
+  }
+
+  .cw-nav__list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+  }
+
+  .cw-nav__link {
+    inline-size: 100%;
+    box-sizing: border-box;
+    padding: 0.55rem 0.85rem;
+    border-block-end: none;
+    border-inline-start: 3px solid transparent;
+  }
+
+  .cw-nav__link[aria-current='page'] {
+    border-inline-start-color: var(--blue-400);
+  }
+}

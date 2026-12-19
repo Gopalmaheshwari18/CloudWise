@@ -1,0 +1,30 @@
+.cw-chart-box {
+  inline-size: 100%;
+  block-size: 340px;
+}
+
+.cw-row-highlight {
+  background-color: var(--blue-50);
+}
+
+.cw-row-highlight:hover {
+  background-color: var(--blue-100);
+}
+
+.cw-subtext {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 400;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.cw-assumptions-list {
+  margin: 0;
+  padding-inline-start: 1.25rem;
+  display: grid;
+  gap: 0.45rem;
+  color: var(--text-secondary);
+  font-size: 0.93rem;
+}
